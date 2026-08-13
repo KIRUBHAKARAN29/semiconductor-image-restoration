@@ -1,0 +1,12 @@
+seed: 1337
+epochs: 100
+batch_size: 4
+num_workers: 2
+learning_rate: 0.0002
+weight_decay: 0.00001
+patch_size: 256
+base_channels: 32
+device: auto
+save_every: 10
+percentile_low: 0.1
+percentile_high: 99.9
